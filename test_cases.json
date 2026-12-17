@@ -1,0 +1,170 @@
+[
+  {
+    "name": "return_to_same_hotel",
+    "description": "Morning checkout/walk at hotel, midday museum visit 3 km away, return to the exact same hotel at night.",
+    "photos": [
+      {"filename": "hotel_am_1.jpg", "timestamp": "2026-06-10T08:15:00Z", "lat": 48.8719, "lng": 2.3318},
+      {"filename": "hotel_am_2.jpg", "timestamp": "2026-06-10T08:25:00Z", "lat": 48.8720, "lng": 2.3319},
+      {"filename": "hotel_am_3.jpg", "timestamp": "2026-06-10T08:35:00Z", "lat": 48.8718, "lng": 2.3317},
+
+      {"filename": "museum_1.jpg", "timestamp": "2026-06-10T10:30:00Z", "lat": 48.8606, "lng": 2.3376},
+      {"filename": "museum_2.jpg", "timestamp": "2026-06-10T10:50:00Z", "lat": 48.8607, "lng": 2.3375},
+      {"filename": "museum_3.jpg", "timestamp": "2026-06-10T11:10:00Z", "lat": 48.8605, "lng": 2.3378},
+      {"filename": "museum_4.jpg", "timestamp": "2026-06-10T11:35:00Z", "lat": 48.8608, "lng": 2.3374},
+      {"filename": "museum_5.jpg", "timestamp": "2026-06-10T12:00:00Z", "lat": 48.8606, "lng": 2.3377},
+
+      {"filename": "hotel_pm_1.jpg", "timestamp": "2026-06-10T21:00:00Z", "lat": 48.8719, "lng": 2.3318},
+      {"filename": "hotel_pm_2.jpg", "timestamp": "2026-06-10T21:10:00Z", "lat": 48.8720, "lng": 2.3317},
+      {"filename": "hotel_pm_3.jpg", "timestamp": "2026-06-10T21:20:00Z", "lat": 48.8719, "lng": 2.3319}
+    ],
+    "expect": {
+      "stop_count": 3,
+      "stop_photo_counts": [3, 5, 3],
+      "unplaced_count": 0
+    }
+  },
+  {
+    "name": "indoor_museum_lost_gps",
+    "description": "Outdoor entrance photos with GPS, 80 minutes inside underground galleries with no GPS (0,0), then outdoor exit photos with GPS.",
+    "photos": [
+      {"filename": "entry_1.jpg", "timestamp": "2026-06-11T14:00:00Z", "lat": 41.9065, "lng": 12.4536},
+      {"filename": "entry_2.jpg", "timestamp": "2026-06-11T14:05:00Z", "lat": 41.9066, "lng": 12.4537},
+      {"filename": "entry_3.jpg", "timestamp": "2026-06-11T14:10:00Z", "lat": 41.9064, "lng": 12.4535},
+
+      {"filename": "gallery_1.jpg", "timestamp": "2026-06-11T14:25:00Z", "lat": 0, "lng": 0},
+      {"filename": "gallery_2.jpg", "timestamp": "2026-06-11T14:40:00Z", "lat": 0, "lng": 0},
+      {"filename": "gallery_3.jpg", "timestamp": "2026-06-11T14:55:00Z", "lat": 0, "lng": 0},
+      {"filename": "gallery_4.jpg", "timestamp": "2026-06-11T15:10:00Z", "lat": 0, "lng": 0},
+      {"filename": "gallery_5.jpg", "timestamp": "2026-06-11T15:25:00Z", "lat": 0, "lng": 0},
+
+      {"filename": "exit_1.jpg", "timestamp": "2026-06-11T15:40:00Z", "lat": 41.9065, "lng": 12.4536},
+      {"filename": "exit_2.jpg", "timestamp": "2026-06-11T15:45:00Z", "lat": 41.9066, "lng": 12.4538}
+    ],
+    "expect": {
+      "stop_count": 1,
+      "stop_photo_counts": [10],
+      "major_stop_count": 1,
+      "unplaced_count": 0
+    }
+  },
+  {
+    "name": "flight_with_midair_no_gps",
+    "description": "Departure airport photos, 2 mid-flight window photos hours later with no GPS, then arrival airport photos.",
+    "photos": [
+      {"filename": "jfk_1.jpg", "timestamp": "2026-06-12T17:00:00Z", "lat": 40.6413, "lng": -73.7781},
+      {"filename": "jfk_2.jpg", "timestamp": "2026-06-12T17:20:00Z", "lat": 40.6415, "lng": -73.7783},
+      {"filename": "jfk_3.jpg", "timestamp": "2026-06-12T17:45:00Z", "lat": 40.6412, "lng": -73.7779},
+      {"filename": "jfk_4.jpg", "timestamp": "2026-06-12T18:00:00Z", "lat": 40.6414, "lng": -73.7782},
+
+      {"filename": "clouds_1.jpg", "timestamp": "2026-06-12T21:15:00Z", "lat": 0, "lng": 0},
+      {"filename": "clouds_2.jpg", "timestamp": "2026-06-12T23:45:00Z", "lat": 0, "lng": 0},
+
+      {"filename": "lhr_1.jpg", "timestamp": "2026-06-13T06:30:00Z", "lat": 51.4700, "lng": -0.4543},
+      {"filename": "lhr_2.jpg", "timestamp": "2026-06-13T06:45:00Z", "lat": 51.4702, "lng": -0.4541},
+      {"filename": "lhr_3.jpg", "timestamp": "2026-06-13T07:00:00Z", "lat": 51.4701, "lng": -0.4544}
+    ],
+    "expect": {
+      "stop_count": 2,
+      "stop_photo_counts": [4, 3],
+      "unplaced_count": 2
+    }
+  },
+  {
+    "name": "quick_burst_vs_long_dinner",
+    "description": "12 rapid burst photos in 30 seconds while passing a street corner vs 4 photos spread over a 90-minute dinner.",
+    "photos": [
+      {"filename": "burst_01.jpg", "timestamp": "2026-06-14T16:00:00Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_02.jpg", "timestamp": "2026-06-14T16:00:02Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_03.jpg", "timestamp": "2026-06-14T16:00:04Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_04.jpg", "timestamp": "2026-06-14T16:00:06Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_05.jpg", "timestamp": "2026-06-14T16:00:08Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_06.jpg", "timestamp": "2026-06-14T16:00:10Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_07.jpg", "timestamp": "2026-06-14T16:00:12Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_08.jpg", "timestamp": "2026-06-14T16:00:14Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_09.jpg", "timestamp": "2026-06-14T16:00:16Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_10.jpg", "timestamp": "2026-06-14T16:00:18Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_11.jpg", "timestamp": "2026-06-14T16:00:20Z", "lat": 43.7696, "lng": 11.2558},
+      {"filename": "burst_12.jpg", "timestamp": "2026-06-14T16:00:22Z", "lat": 43.7696, "lng": 11.2558},
+
+      {"filename": "dinner_1.jpg", "timestamp": "2026-06-14T19:00:00Z", "lat": 43.7760, "lng": 11.2480},
+      {"filename": "dinner_2.jpg", "timestamp": "2026-06-14T19:30:00Z", "lat": 43.7760, "lng": 11.2481},
+      {"filename": "dinner_3.jpg", "timestamp": "2026-06-14T20:00:00Z", "lat": 43.7761, "lng": 11.2480},
+      {"filename": "dinner_4.jpg", "timestamp": "2026-06-14T20:30:00Z", "lat": 43.7760, "lng": 11.2480}
+    ],
+    "expect": {
+      "stop_count": 2,
+      "stop_photo_counts": [12, 4],
+      "major_flags": [false, true],
+      "major_stop_count": 1,
+      "unplaced_count": 0
+    }
+  },
+  {
+    "name": "train_ride_window_snapshots",
+    "description": "Origin station (25 min), 2 isolated window shots along a 200 km rail journey, and destination station (25 min).",
+    "photos": [
+      {"filename": "rome_1.jpg", "timestamp": "2026-06-15T09:00:00Z", "lat": 41.9009, "lng": 12.5020},
+      {"filename": "rome_2.jpg", "timestamp": "2026-06-15T09:08:00Z", "lat": 41.9010, "lng": 12.5021},
+      {"filename": "rome_3.jpg", "timestamp": "2026-06-15T09:16:00Z", "lat": 41.9008, "lng": 12.5019},
+      {"filename": "rome_4.jpg", "timestamp": "2026-06-15T09:25:00Z", "lat": 41.9009, "lng": 12.5020},
+
+      {"filename": "train_window_1.jpg", "timestamp": "2026-06-15T10:15:00Z", "lat": 42.6500, "lng": 12.1000},
+      {"filename": "train_window_2.jpg", "timestamp": "2026-06-15T10:55:00Z", "lat": 43.2500, "lng": 11.7500},
+
+      {"filename": "florence_1.jpg", "timestamp": "2026-06-15T11:30:00Z", "lat": 43.7764, "lng": 11.2479},
+      {"filename": "florence_2.jpg", "timestamp": "2026-06-15T11:38:00Z", "lat": 43.7765, "lng": 11.2480},
+      {"filename": "florence_3.jpg", "timestamp": "2026-06-15T11:46:00Z", "lat": 43.7763, "lng": 11.2478},
+      {"filename": "florence_4.jpg", "timestamp": "2026-06-15T11:55:00Z", "lat": 43.7764, "lng": 11.2479}
+    ],
+    "expect": {
+      "stop_count": 4,
+      "stop_photo_counts": [4, 1, 1, 4],
+      "major_flags": [true, false, false, true],
+      "major_stop_count": 2,
+      "unplaced_count": 0
+    }
+  },
+  {
+    "name": "adjacent_cafe_and_church",
+    "description": "20-minute espresso stop at a cafe, then walking ~120m down the street to spend 50 minutes at a church.",
+    "photos": [
+      {"filename": "cafe_1.jpg", "timestamp": "2026-06-16T10:00:00Z", "lat": 45.4371, "lng": 12.3326},
+      {"filename": "cafe_2.jpg", "timestamp": "2026-06-16T10:10:00Z", "lat": 45.4371, "lng": 12.3326},
+      {"filename": "cafe_3.jpg", "timestamp": "2026-06-16T10:20:00Z", "lat": 45.4371, "lng": 12.3327},
+
+      {"filename": "church_1.jpg", "timestamp": "2026-06-16T10:35:00Z", "lat": 45.4381, "lng": 12.3332},
+      {"filename": "church_2.jpg", "timestamp": "2026-06-16T10:45:00Z", "lat": 45.4382, "lng": 12.3333},
+      {"filename": "church_3.jpg", "timestamp": "2026-06-16T10:55:00Z", "lat": 45.4381, "lng": 12.3331},
+      {"filename": "church_4.jpg", "timestamp": "2026-06-16T11:10:00Z", "lat": 45.4382, "lng": 12.3332},
+      {"filename": "church_5.jpg", "timestamp": "2026-06-16T11:25:00Z", "lat": 45.4381, "lng": 12.3332}
+    ],
+    "expect": {
+      "stop_count": 2,
+      "stop_photo_counts": [3, 5],
+      "unplaced_count": 0
+    }
+  },
+  {
+    "name": "out_of_order_and_undated_files",
+    "description": "Shared album with non-chronological filenames across 2 stops plus 2 undated screenshots/memes.",
+    "photos": [
+      {"filename": "Z_sunset_late.jpg", "timestamp": "2026-06-17T19:40:00Z", "lat": 36.4618, "lng": 25.3753},
+      {"filename": "IMG_9001_garden.jpg", "timestamp": "2026-06-17T11:00:00Z", "lat": 37.9715, "lng": 23.7257},
+      {"filename": "screenshot_ticket.jpg", "timestamp": null, "lat": null, "lng": null},
+      {"filename": "A_sunset_early.jpg", "timestamp": "2026-06-17T19:20:00Z", "lat": 36.4619, "lng": 25.3754},
+      {"filename": "PXL_0002_garden.jpg", "timestamp": "2026-06-17T11:20:00Z", "lat": 37.9716, "lng": 23.7258},
+      {"filename": "meme_no_date.jpg", "timestamp": null, "lat": null, "lng": null},
+      {"filename": "B_sunset_mid.jpg", "timestamp": "2026-06-17T19:30:00Z", "lat": 36.4618, "lng": 25.3753},
+      {"filename": "CAM_0003_garden.jpg", "timestamp": "2026-06-17T11:40:00Z", "lat": 37.9715, "lng": 23.7257}
+    ],
+    "expect": {
+      "stop_count": 2,
+      "stop_photo_counts": [3, 3],
+      "stop_photo_orders": [
+        ["IMG_9001_garden.jpg", "PXL_0002_garden.jpg", "CAM_0003_garden.jpg"],
+        ["A_sunset_early.jpg", "B_sunset_mid.jpg", "Z_sunset_late.jpg"]
+      ],
+      "unplaced_count": 2
+    }
+  }
+]
